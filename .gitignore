@@ -1,0 +1,37 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# Data
+data/
+*.csv
+*.npy
+*.npz
+*.h5
+*.pth  # 模型文件，除非你特别想保留某个版本，否则建议忽略
+
+# Logs & outputs
+*.log
+logs/
+training_history.png  # 如果每次训练都会重新生成，建议忽略
+results/
+output/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.swp
+*~
